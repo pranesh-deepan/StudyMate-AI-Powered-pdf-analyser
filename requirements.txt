@@ -1,0 +1,38 @@
+# Core Dependencies
+flask>=3.0.0
+python-dotenv>=1.0.0
+
+# PDF Processing
+pypdf>=3.0.0
+pdfplumber>=0.10.0
+
+# Machine Learning & NLP
+torch>=2.1.0
+transformers>=4.30.0
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4  # CPU version of FAISS
+accelerate>=0.20.0
+# No bitsandbytes needed for CPU-only
+
+# Vector Database
+numpy>=1.26.0  # Version with Python 3.13 support
+scikit-learn>=1.3.0  # For some similarity metrics
+
+# Performance
+accelerate>=0.20.0
+bitsandbytes>=0.43.0  # For 4-bit quantization
+
+# Utilities
+tqdm>=4.66.0
+python-multipart>=0.0.6  # For file uploads
+Werkzeug>=3.0.0  # WSGI utility library for Python
+
+# Development
+pytest>=8.0.0
+pytest-cov>=4.1.0
+black>=24.0.0
+flake8>=7.0.0
+
+# Production
+gunicorn>=21.0.0  # Production WSGI server
+gevent>=24.0.0  # For async workers in production
